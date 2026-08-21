@@ -1,3 +1,5 @@
+
+
 # Document Classifier with Fast API and LayoutLMv3
 
 ### Project description
@@ -11,7 +13,7 @@ The classifier is a fine-tuned, multimodal LayoutLMv3 ([paper](https://arxiv.org
 
     **How to:**
 
-    *Clone the repo. Start your Docker. Open a terminal and run the docker compose file with the following command: docker-compose -f ../path/docker-compose-run-app.yml up (set your own path to the file <- ../path/file.yml)*
+    *Clone the repo. Start your Docker. Open a terminal and run the docker compose file with the following command: docker-compose -f docker-compose-run-app.yml up (run it from the repository root)*
 
 2. Endpoints
 
@@ -92,5 +94,3 @@ As the application itself the pipeline is also pretty simple and straightforward
     
 
     As you can see in the notebooks/3_eval_model_performance.ipynb notebook I used the previously saved dataset to evalute the performance. Unfortunetly with real-world/modern examples I haven't experience the same acceptable performance, as you can see above in this documentation the USAGE/ENDPOINTS/POST part on the image example the response of the model predicted 'BUDGET' class while the uploaded file is an 'INVOICE'.
-
-    
